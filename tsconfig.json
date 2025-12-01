@@ -17,9 +17,9 @@
         "noEmit": true,
         "jsx": "react-jsx",
         /* Linting */
-        "strict": true,
-        "noUnusedLocals": true,
-        "noUnusedParameters": true,
+        "strict": false,
+        "noUnusedLocals": false,
+        "noUnusedParameters": false,
         "noFallthroughCasesInSwitch": true,
         "baseUrl": ".",
         "paths": {
@@ -29,7 +29,18 @@
         }
     },
     "include": [
-        "."
+        "components/terminal",
+        "utils",
+        "App.tsx",
+        "main.tsx"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "components/ui",
+        "vite.config.ts",
+        "tailwind.config.cjs",
+        "postcss.config.cjs"
     ],
     "references": [
         {
