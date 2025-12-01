@@ -7,11 +7,8 @@ export const IdVisualRender: React.FC = () => {
     const sceneRef = useRef<THREE.Scene | null>(null);
     const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
     const rendererRef = useRef<THREE.WebGLRenderer | null>(null);
-    const geometryRef = useRef<THREE.BufferGeometry | null>(null);
-    const materialRef = useRef<THREE.LineBasicMaterial | null>(null);
-    const meshRef = useRef<THREE.LineSegments | null>(null);
     const frameIdRef = useRef<number>(0);
-    const originalPositionsRef = useRef<Float32Array | null>(null);
+
 
     useEffect(() => {
         if (!containerRef.current) return;
